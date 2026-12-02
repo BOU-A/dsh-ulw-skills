@@ -22,7 +22,7 @@ dsh plugin --profile web add D:\CODEX\test\ulw-skills-bundle
 cd D:\CODEX\test\ulw-skills-bundle
 
 # 在 GitHub 网页新建空仓库 dsh-ulw-skills（不要勾 README / .gitignore / license）
-git remote add origin https://github.com/<你的用户名>/dsh-ulw-skills.git
+git remote add origin https://github.com/BOU-A/dsh-ulw-skills.git
 git push -u origin main
 ```
 
@@ -33,7 +33,7 @@ git push -u origin main
 也可用命令行（需已登录的 gh）：
 
 ```sh
-gh repo edit <你的用户名>/dsh-ulw-skills --add-topic dsh-plugin
+gh repo edit BOU-A/dsh-ulw-skills --add-topic dsh-plugin
 ```
 
 验证：打开 https://github.com/topics/dsh-plugin ，仓库应出现在列表里（GitHub 有几分钟延迟）。
@@ -45,8 +45,8 @@ gh repo edit <你的用户名>/dsh-ulw-skills --add-topic dsh-plugin
 
 ```sh
 npm pkg set "repository.type=git" ^
-            "repository.url=git+https://github.com/<你的用户名>/dsh-ulw-skills.git" ^
-            "homepage=https://github.com/<你的用户名>/dsh-ulw-skills#readme"
+            "repository.url=git+https://github.com/BOU-A/dsh-ulw-skills.git" ^
+            "homepage=https://github.com/BOU-A/dsh-ulw-skills#readme"
 git add package.json && git commit -m "chore: add repository metadata" && git push
 ```
 
@@ -59,7 +59,7 @@ npm login
 npm publish --access public
 ```
 
-发完把 README 里的 `<owner>` 换成真实用户名，再提交一次。
+发完把 README 里的 `BOU-A` 换成真实用户名，再提交一次。
 
 ## 5. 以后想上架时的两个选项（本次不做）
 

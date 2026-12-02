@@ -34,5 +34,14 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BOU-A/dsh-ulw-skills.git"
+  },
+  "homepage": "https://github.com/BOU-A/dsh-ulw-skills#readme",
+  "bugs": {
+    "url": "https://github.com/BOU-A/dsh-ulw-skills/issues"
+  },
+  "author": "BOU-A"
 }
