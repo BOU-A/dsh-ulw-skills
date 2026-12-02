@@ -3,17 +3,22 @@
 给 DeepSeek Harness（DSH）加三种工作模式：**ulw 超工作**、**ulwafter 改动复盘**、**ulwplan 规划**。
 纯技能组合包（bundle）：只注册 SKILL.md，不加工具、不加 UI、不改提示词。
 
-[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/BOU-A/dsh-ulw-skills)
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/bou-a/dsh-ulw-skills)
+[![npm](https://img.shields.io/npm/v/dsh-ulw-skills.svg)](https://www.npmjs.com/package/dsh-ulw-skills)
+[![license](https://img.shields.io/npm/l/dsh-ulw-skills.svg)](LICENSE)
 
 ## 安装
 
 ```sh
-# npm（推荐）
+# npm（推荐，预构建、无需授权构建脚本）
 dsh plugin --profile web add dsh-ulw-skills
 
-# 或从本仓库源码安装
+# 或直接从本仓库源码安装
 dsh plugin --profile web add github:BOU-A/dsh-ulw-skills
 ```
+
+- npm: <https://www.npmjs.com/package/dsh-ulw-skills>
+- 仓库: <https://github.com/BOU-A/dsh-ulw-skills>
 
 桌面端也可以打开 **插件 → 安装**，spec 填包名或仓库地址。装完重启一次，技能目录里会出现 `ulw` / `ulwafter` / `ulwplan`。
 
