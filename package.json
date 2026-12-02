@@ -1,6 +1,6 @@
 {
   "name": "dsh-ulw-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "ulw / ulwafter / ulwplan 三个技能的 DSH 组合包：超工作模式、改动复盘、规划模式（纯技能，无工具、无 UI）",
   "type": "module",
   "main": "lib/index.js",
