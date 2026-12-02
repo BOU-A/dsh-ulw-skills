@@ -1,0 +1,5 @@
+# dsh-ulw-skills 组合包 patch：向 profile 根树插入本包插件。
+# name 写裸包名 → 由 profile 的 node_modules 解析到本包 main（lib/index.js）。
+- insert:
+    - id: ulw-skills
+      name: dsh-ulw-skills

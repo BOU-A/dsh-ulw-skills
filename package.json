@@ -1,0 +1,38 @@
+{
+  "name": "dsh-ulw-skills",
+  "version": "0.1.0",
+  "description": "ulw / ulwafter / ulwplan 三个技能的 DSH 组合包：超工作模式、改动复盘、规划模式（纯技能，无工具、无 UI）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "lib/index.js",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skills",
+    "ulw",
+    "ultrawork",
+    "planning"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.3"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
